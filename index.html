@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Param Mehta</title>
+<meta name="author" content="Param Mehta">
+<meta name="description" content="Param Mehta, computer science student at Manipal University Jaipur. Projects, experience and CV.">
+<link rel="icon" href="assets/me.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+<main>
+
+<header class="profile">
+  <img class="photo" src="assets/me.jpg" alt="Param Mehta at the beach">
+  <div>
+    <h1 class="name">Param Mehta</h1>
+    <p>hi, i'm param 👋 a <i>professional hobbyist</i> who likes coding and gaming, in whichever order the deadline allows. officially i'm studying computer science at <a href="https://jaipur.manipal.edu/">manipal university jaipur</a>. unofficially i'm building systems, dev tools and ai agents instead of sleeping 🦀</p>
+    <p>summer 2026 i interned at <a href="https://37signals.com/">37signals</a>, writing ruby on rails around <a href="https://www.hey.com/">hey</a> and <a href="https://basecamp.com/">basecamp</a>, and somehow they let me touch real code. i've been hanging around <a href="https://hackclub.com/">hack club</a> since 2023, and lately i've been poking <a href="https://github.com/meshery/meshery/pulls?q=is%3Apr+author%3Ax1-xh">meshery</a> until go and kubernetes make sense (any day now).</p>
+    <p>i also helped run midnight 🌙, a hackathon in vienna with about 150 teenagers. everyone survived, including the wifi (probably).</p>
+  </div>
+</header>
+
+<nav class="links">
+  <a href="mailto:parammehta06@gmail.com">Email</a> /
+  <a href="https://github.com/x1-xh">GitHub</a> /
+  <a href="https://www.linkedin.com/in/param-mehta-a00b41298/">LinkedIn</a> /
+  <a href="assets/Param-Mehta-CV.pdf">CV</a>
+</nav>
+
+<section class="timeline" aria-label="Experience">
+  <div><span class="logo"><img src="assets/layer5.png" alt="Layer5 logo"></span><h3>Open Source Contributor</h3><p>Layer5 · Meshery</p><p>2026 – Present</p></div>
+  <div><span class="logo"><img src="assets/37signals.png" alt="37signals logo"></span><h3>Summer Intern</h3><p>37signals</p><p>May – Aug 2026</p></div>
+  <div><span class="logo"><img src="assets/hackclub.png" alt="Hack Club logo"></span><h3>Engineering Contributor</h3><p>Hack Club</p><p>2023 – Present</p></div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+
+  <article class="project">
+    <a class="thumb" href="https://github.com/clustralabs/kaelix"><img src="assets/kaelix.gif" alt="Animation: clicking deploy, Kaelix builds the app and Docker runs it on your own server"></a>
+    <div>
+      <a class="title" href="https://github.com/clustralabs/kaelix">Kaelix: a self-hostable alternative to Vercel, Render and Fly.io</a>
+      <p class="stack">Rust · Axum · Next.js · React · Docker</p>
+      <p>Infrastructure for deploying and managing applications on your own hardware. I contributed backend functionality in Rust/Axum, connected the database to the frontend and built containerised deployment infrastructure.</p>
+      <p><a href="https://github.com/clustralabs/kaelix">Code</a></p>
+    </div>
+  </article>
+
+  <article class="project">
+    <a class="thumb" href="https://github.com/x1-xh/cortex"><img src="assets/cortex.gif" alt="Animation: the model asks, Cortex checks the request, a tool runs it and the result goes back to the model"></a>
+    <div>
+      <a class="title" href="https://github.com/x1-xh/cortex">Cortex: a terminal AI coding agent and execution harness</a>
+      <p class="stack">Rust · Ratatui · SQLite · Ollama · MCP · Docker</p>
+      <p>Inspects repositories, edits code, runs shell commands, fixes errors and runs tests inside a confined workspace. Works with local models through Ollama or hosted Claude, OpenAI and Google models, with an MCP manager, multi-agent bus, sandbox policies and deterministic replay.</p>
+      <p><a href="https://github.com/x1-xh/cortex">Code</a> • <a href="https://cortex.parammehta06-39a.workers.dev/">Docs</a></p>
+    </div>
+  </article>
+
+  <article class="project">
+    <a class="thumb" href="https://github.com/x1-xh/offline-mesh"><img src="assets/offline-mesh.gif" alt="Animation: an SOS hops over Bluetooth from phone A through B and C to D without internet"></a>
+    <div>
+      <a class="title" href="https://github.com/x1-xh/offline-mesh">Offline Mesh: a Bluetooth LE relay for SOS</a>
+      <p class="stack">React Native · Expo · TypeScript · BLE · Kotlin · Swift</p>
+      <p>Decentralised multi-hop messaging and SOS that works without cellular networks or internet. A TTL-based relay protocol with deduplication, persistent node identities and hop-path tracking, backed by native BLE modules for Android and iOS.</p>
+      <p><a href="https://github.com/x1-xh/offline-mesh">Code</a></p>
+    </div>
+  </article>
+
+  <p>More on <a href="https://github.com/x1-xh?tab=repositories">GitHub</a>, including <a href="https://github.com/x1-xh/kopy">kopy</a>, a private encrypted pastebin.</p>
+</section>
+
+</main>
+</body>
+</html>
